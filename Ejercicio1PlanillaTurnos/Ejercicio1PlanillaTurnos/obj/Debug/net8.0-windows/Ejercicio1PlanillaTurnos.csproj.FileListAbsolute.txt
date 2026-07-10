@@ -1,0 +1,16 @@
+C:\Users\ASUS\Desktop\Nueva carpeta\Ejercicio1PlanillaTurnos\Ejercicio1PlanillaTurnos\bin\Debug\net8.0-windows\Ejercicio1PlanillaTurnos.exe
+C:\Users\ASUS\Desktop\Nueva carpeta\Ejercicio1PlanillaTurnos\Ejercicio1PlanillaTurnos\bin\Debug\net8.0-windows\Ejercicio1PlanillaTurnos.deps.json
+C:\Users\ASUS\Desktop\Nueva carpeta\Ejercicio1PlanillaTurnos\Ejercicio1PlanillaTurnos\bin\Debug\net8.0-windows\Ejercicio1PlanillaTurnos.runtimeconfig.json
+C:\Users\ASUS\Desktop\Nueva carpeta\Ejercicio1PlanillaTurnos\Ejercicio1PlanillaTurnos\bin\Debug\net8.0-windows\Ejercicio1PlanillaTurnos.dll
+C:\Users\ASUS\Desktop\Nueva carpeta\Ejercicio1PlanillaTurnos\Ejercicio1PlanillaTurnos\bin\Debug\net8.0-windows\Ejercicio1PlanillaTurnos.pdb
+C:\Users\ASUS\Desktop\Nueva carpeta\Ejercicio1PlanillaTurnos\Ejercicio1PlanillaTurnos\obj\Debug\net8.0-windows\Ejercicio1PlanillaTurnos.Form1.resources
+C:\Users\ASUS\Desktop\Nueva carpeta\Ejercicio1PlanillaTurnos\Ejercicio1PlanillaTurnos\obj\Debug\net8.0-windows\Ejercicio1PlanillaTurnos.csproj.GenerateResource.cache
+C:\Users\ASUS\Desktop\Nueva carpeta\Ejercicio1PlanillaTurnos\Ejercicio1PlanillaTurnos\obj\Debug\net8.0-windows\Ejercicio1PlanillaTurnos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\Nueva carpeta\Ejercicio1PlanillaTurnos\Ejercicio1PlanillaTurnos\obj\Debug\net8.0-windows\Ejercicio1PlanillaTurnos.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\Nueva carpeta\Ejercicio1PlanillaTurnos\Ejercicio1PlanillaTurnos\obj\Debug\net8.0-windows\Ejercicio1PlanillaTurnos.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\Nueva carpeta\Ejercicio1PlanillaTurnos\Ejercicio1PlanillaTurnos\obj\Debug\net8.0-windows\Ejercicio1PlanillaTurnos.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\Nueva carpeta\Ejercicio1PlanillaTurnos\Ejercicio1PlanillaTurnos\obj\Debug\net8.0-windows\Ejercicio1PlanillaTurnos.dll
+C:\Users\ASUS\Desktop\Nueva carpeta\Ejercicio1PlanillaTurnos\Ejercicio1PlanillaTurnos\obj\Debug\net8.0-windows\refint\Ejercicio1PlanillaTurnos.dll
+C:\Users\ASUS\Desktop\Nueva carpeta\Ejercicio1PlanillaTurnos\Ejercicio1PlanillaTurnos\obj\Debug\net8.0-windows\Ejercicio1PlanillaTurnos.pdb
+C:\Users\ASUS\Desktop\Nueva carpeta\Ejercicio1PlanillaTurnos\Ejercicio1PlanillaTurnos\obj\Debug\net8.0-windows\Ejercicio1PlanillaTurnos.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\Nueva carpeta\Ejercicio1PlanillaTurnos\Ejercicio1PlanillaTurnos\obj\Debug\net8.0-windows\ref\Ejercicio1PlanillaTurnos.dll
